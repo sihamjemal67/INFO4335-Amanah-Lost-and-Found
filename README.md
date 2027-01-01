@@ -178,12 +178,9 @@ From users stating that an item belongs to them.
 One user can have many items and many claims. An item can have many claims.
 
 
-
-
-
-
 8. Flowchart
 The flowchart shows how the user logs in and either reports an item or searches for one and claims it. The person who found the item then either accepts or rejects the claim, and if rejected the user goes back to the item list.
+
 
 9. References
 
